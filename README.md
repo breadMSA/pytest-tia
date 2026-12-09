@@ -288,7 +288,7 @@ where that blob may not be fetched. The diff itself still needs the base
 
 ## Related projects
 
-- [Blastradius](https://github.com/baokhang83/blastradius): dependency-based
+- [Blastradius](https://gitlab.com/khangbao/blastradius): dependency-based
   test selection for the JVM (Maven, Gradle, JUnit 5). It selects at class
   level, validates with mutation testing, and found the same "only the first
   test gets credited" recorder bug that tia hit with coverage's `sysmon` core.
