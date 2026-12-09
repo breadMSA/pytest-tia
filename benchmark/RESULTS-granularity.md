@@ -1,7 +1,7 @@
 # Benchmark: method-level vs file-level selection
 
 Is tia's method-level precision worth it over the cheaper file/class-level
-granularity that Ekstazi (and [Blastradius](https://github.com/baokhang83/blastradius)
+granularity that Ekstazi (and [Blastradius](https://gitlab.com/khangbao/blastradius)
 on the JVM) use? Same commits, same map, selected both ways.
 
 * **method** — tia as shipped: a test runs if it executed a changed function.
